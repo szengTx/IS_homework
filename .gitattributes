@@ -1,0 +1,4 @@
+# 所有 CSV 文件保持原样
+*.csv text=false
+
+
